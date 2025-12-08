@@ -97,7 +97,7 @@ Full power query transformations here →
 ## 👨‍💻 Author
 **Srinivas Ch**  
 Full Stack Java & Data Analytics Enthusiast  
-📧 Email: your-email-here  
+📧 Email: srinivaschandragiri72@gmail.com 
 🌐 GitHub: https://github.com/chsrinivas-dev
 
 ---
